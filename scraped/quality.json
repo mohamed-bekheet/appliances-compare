@@ -1,25 +1,33 @@
 {
- "date": "2026-11-20",
- "total": 10312,
+ "date": "2026-11-27",
+ "total": 10890,
  "per_shop": {
+  "2B": {
+   "listings": 291,
+   "no_specs": 266,
+   "no_model": 58,
+   "price_outlier": 2
+  },
   "Al Reyada": {
-   "listings": 1366,
+   "listings": 1395,
    "no_model": 409,
-   "no_specs": 591
+   "no_specs": 591,
+   "stale_14d": 2
   },
   "Azmy": {
-   "listings": 383,
-   "no_specs": 252,
+   "listings": 385,
+   "no_specs": 254,
+   "stale_14d": 6,
    "no_model": 21
   },
   "B.TECH": {
-   "listings": 1221,
-   "no_image": 69,
-   "no_image_anywhere": 63,
+   "listings": 1254,
+   "no_image": 70,
+   "no_image_anywhere": 62,
    "no_url": 56,
-   "no_specs": 399,
-   "no_model": 222,
-   "stale_14d": 69
+   "no_specs": 413,
+   "no_model": 231,
+   "stale_14d": 66
   },
   "Cairo Sales": {
    "listings": 15,
@@ -34,7 +42,7 @@
    "no_image": 69,
    "stale_14d": 69,
    "no_specs": 64,
-   "no_image_anywhere": 14
+   "no_image_anywhere": 12
   },
   "Carrefour (Electro Zone)": {
    "listings": 1,
@@ -50,21 +58,22 @@
    "listings": 717,
    "no_specs": 489,
    "no_model": 100,
+   "stale_14d": 51,
    "no_image": 13,
    "no_image_anywhere": 4
   },
   "Gaballah": {
-   "listings": 579,
+   "listings": 580,
    "no_specs": 324,
    "no_model": 145
   },
   "Jumia": {
-   "listings": 2359,
-   "no_specs": 2201,
-   "no_model": 1235,
-   "no_image": 7,
+   "listings": 2517,
+   "no_specs": 2284,
+   "no_model": 1303,
+   "stale_14d": 157,
+   "no_image": 6,
    "no_image_anywhere": 5,
-   "stale_14d": 2,
    "price_outlier": 1
   },
   "Nomor": {
@@ -74,19 +83,19 @@
    "stale_14d": 1
   },
   "Raneen": {
-   "listings": 1730,
-   "no_image": 33,
-   "no_image_anywhere": 27,
-   "no_specs": 1520,
-   "stale_14d": 18,
-   "no_model": 227
+   "listings": 1784,
+   "no_image": 28,
+   "no_image_anywhere": 23,
+   "no_specs": 1533,
+   "stale_14d": 100,
+   "no_model": 235
   },
   "Shaheen": {
    "listings": 1
   },
   "Shaheen EG": {
-   "listings": 288,
-   "no_specs": 187,
+   "listings": 294,
+   "no_specs": 126,
    "no_model": 59
   },
   "Tabseeta": {
@@ -95,15 +104,15 @@
    "no_model": 3
   },
   "Wazen": {
-   "listings": 1441,
-   "no_specs": 465,
-   "no_model": 185
+   "listings": 1445,
+   "no_specs": 468,
+   "no_model": 184
   },
   "Zanussi Official": {
    "listings": 84,
    "no_image": 21,
-   "stale_14d": 17,
-   "no_image_anywhere": 19,
+   "stale_14d": 21,
+   "no_image_anywhere": 18,
    "no_model": 26,
    "no_specs": 41
   },
@@ -118,6 +127,20 @@
   }
  },
  "outliers": [
+  {
+   "id": 10898,
+   "shop": "2B",
+   "name": "Beko Built-in Hood 60 CM - White - BHCA66741BWHSE",
+   "price": 100000,
+   "median": 12850
+  },
+  {
+   "id": 10899,
+   "shop": "2B",
+   "name": "Beko Built-in Hood 60 CM - Black - BHCA66641BFBHSE",
+   "price": 100000,
+   "median": 13549
+  },
   {
    "id": 9341,
    "shop": "Jumia",
