@@ -1,33 +1,34 @@
 {
- "date": "2026-11-27",
- "total": 10890,
+ "date": "2026-12-04",
+ "total": 11768,
  "per_shop": {
   "2B": {
-   "listings": 291,
-   "no_specs": 266,
-   "no_model": 58,
+   "listings": 295,
+   "no_specs": 270,
+   "no_model": 59,
    "price_outlier": 2
   },
   "Al Reyada": {
-   "listings": 1395,
-   "no_model": 409,
-   "no_specs": 591,
-   "stale_14d": 2
+   "listings": 1400,
+   "no_model": 411,
+   "no_specs": 589,
+   "stale_14d": 3
   },
   "Azmy": {
-   "listings": 385,
-   "no_specs": 254,
-   "stale_14d": 6,
+   "listings": 397,
+   "no_specs": 260,
+   "stale_14d": 11,
    "no_model": 21
   },
   "B.TECH": {
-   "listings": 1254,
-   "no_image": 70,
-   "no_image_anywhere": 62,
+   "listings": 1352,
+   "no_image": 68,
+   "no_image_anywhere": 61,
    "no_url": 56,
-   "no_specs": 413,
-   "no_model": 231,
-   "stale_14d": 66
+   "no_specs": 436,
+   "no_model": 253,
+   "stale_14d": 65,
+   "price_outlier": 3
   },
   "Cairo Sales": {
    "listings": 15,
@@ -55,26 +56,26 @@
    "stale_14d": 1
   },
   "Ehab Center": {
-   "listings": 717,
-   "no_specs": 489,
-   "no_model": 100,
-   "stale_14d": 51,
-   "no_image": 13,
-   "no_image_anywhere": 4
+   "listings": 750,
+   "no_specs": 514,
+   "stale_14d": 100,
+   "no_model": 106,
+   "no_image": 11,
+   "no_image_anywhere": 2
   },
   "Gaballah": {
-   "listings": 580,
-   "no_specs": 324,
+   "listings": 581,
+   "no_specs": 325,
    "no_model": 145
   },
   "Jumia": {
-   "listings": 2517,
-   "no_specs": 2284,
-   "no_model": 1303,
-   "stale_14d": 157,
-   "no_image": 6,
-   "no_image_anywhere": 5,
-   "price_outlier": 1
+   "listings": 3175,
+   "no_specs": 2901,
+   "no_model": 1686,
+   "stale_14d": 126,
+   "no_image": 5,
+   "no_image_anywhere": 4,
+   "price_outlier": 3
   },
   "Nomor": {
    "listings": 1,
@@ -83,20 +84,22 @@
    "stale_14d": 1
   },
   "Raneen": {
-   "listings": 1784,
+   "listings": 1832,
    "no_image": 28,
-   "no_image_anywhere": 23,
-   "no_specs": 1533,
-   "stale_14d": 100,
-   "no_model": 235
+   "no_image_anywhere": 24,
+   "no_specs": 1545,
+   "stale_14d": 176,
+   "no_model": 250,
+   "price_outlier": 1
   },
   "Shaheen": {
-   "listings": 1
+   "listings": 1,
+   "stale_14d": 1
   },
   "Shaheen EG": {
-   "listings": 294,
-   "no_specs": 126,
-   "no_model": 59
+   "listings": 301,
+   "no_specs": 123,
+   "no_model": 58
   },
   "Tabseeta": {
    "listings": 43,
@@ -104,17 +107,18 @@
    "no_model": 3
   },
   "Wazen": {
-   "listings": 1445,
-   "no_specs": 468,
-   "no_model": 184
+   "listings": 1456,
+   "no_specs": 472,
+   "no_model": 183,
+   "stale_14d": 4
   },
   "Zanussi Official": {
-   "listings": 84,
-   "no_image": 21,
-   "stale_14d": 21,
-   "no_image_anywhere": 18,
+   "listings": 85,
+   "no_image": 19,
+   "stale_14d": 19,
+   "no_image_anywhere": 17,
    "no_model": 26,
-   "no_specs": 41
+   "no_specs": 42
   },
   "Zanussi Showroom": {
    "listings": 13,
@@ -128,18 +132,53 @@
  },
  "outliers": [
   {
+   "id": 11049,
+   "shop": "B.TECH",
+   "name": "Toshiba Top Load washing Machine , 8 kg , Silver - AW-J800AUPEG",
+   "price": 500000,
+   "median": 11999
+  },
+  {
+   "id": 11053,
+   "shop": "B.TECH",
+   "name": "Toshiba Top Load washing Machine , 11 kg , Silver - AEW-E1150SUP(DS)",
+   "price": 500000,
+   "median": 19107
+  },
+  {
+   "id": 11016,
+   "shop": "B.TECH",
+   "name": "Midea NoFrost Upright Deep Freezer , 174 Liter Inverter Motor , Silver - MDRU255",
+   "price": 500000,
+   "median": 21999
+  },
+  {
    "id": 10898,
    "shop": "2B",
    "name": "Beko Built-in Hood 60 CM - White - BHCA66741BWHSE",
    "price": 100000,
-   "median": 12850
+   "median": 13400
   },
   {
    "id": 10899,
    "shop": "2B",
    "name": "Beko Built-in Hood 60 CM - Black - BHCA66641BFBHSE",
    "price": 100000,
-   "median": 13549
+   "median": 13899
+  },
+  {
+   "id": 11142,
+   "shop": "Jumia",
+   "name": "Fresh ديب فريزر رأسي فريش 6 أدراج بدون مقبض- تحكم باللمس أستانلس ستيل /FNU-MRT 2",
+   "price": 100000,
+   "median": 23096
+  },
+  {
+   "id": 11158,
+   "shop": "Jumia",
+   "name": "Fresh ديب فريزر رأسي 7 ادراج - تحكم باللمس أسود /MT301B",
+   "price": 100000,
+   "median": 25294
   },
   {
    "id": 9341,
@@ -147,6 +186,13 @@
    "name": "Bosch شفاط بوش DWP64CC60Z مزود بإضاءة LED، 60 سم - أسود",
    "price": 39999,
    "median": 14444
+  },
+  {
+   "id": 3820,
+   "shop": "Raneen",
+   "name": "غسالة فول اوتوماتيك بيكو، 9 كيلو، 1200 لفة، شاشة ديجيتال، باب كبير، WTX 91232 XM",
+   "price": 39810,
+   "median": 15859
   }
  ]
 }
