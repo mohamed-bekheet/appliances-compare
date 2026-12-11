@@ -6,11 +6,10 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - LG (غسالة): `F4R6VYGCP` [Jumia] ~ `F4R6VYGCP9` [Raneen] - same colour words - possibly the same product
 - LG (غسالة): `F4V5RYP2T` [Jumia, Raneen] ~ `F4V5RYP2T75` [Azmy] - no colour words in titles
 - TOSHIBA (غسالة): `E1050SUP` [Wazen] ~ `E1050SUPSS` [Raneen] - colour differs: ابيض vs فضي
-- TOSHIBA (غسالة): `TWBJ80S2` [Wazen] ~ `TWBJ80S2E` [B.TECH] - no colour words in titles
-- TOSHIBA (غسالة): `TWBK100GF4` [B.TECH, Carrefour, Wazen] ~ `TWBK100GF4EG` [Jumia] - same colour words - possibly the same product
+- TOSHIBA (غسالة): `TWBJ80S2` [Wazen] ~ `TWBJ80S2E` [B.TECH, Jumia] - no colour words in titles
 - TOSHIBA (غسالة): `TWT25BZU115MW` [Jumia] ~ `TWT25BZU115MWE` [B.TECH] - same colour words - possibly the same product
+- FRESH (غسالة): `FTM12F12` [B.TECH] ~ `FTM12F12S` [Jumia] - colour differs: اسود vs فضي
 - FRESH (غسالة): `FWS800` [Raneen] ~ `FWS800NB` [Jumia] - no colour words in titles
-- FRESH (غسالة): `FWT500` [Ehab Center] ~ `FWT500NA` [Jumia] - no colour words in titles
 - FRESH (غسالة): `SWM400` [B.TECH] ~ `SWM400NA` [Jumia, Raneen, Shaheen EG] - same colour words - possibly the same product
 - FRESH (غسالة): `W7DD1255PC` [Raneen, Wazen] ~ `W7DD1255PCCG` [B.TECH, Carrefour] - colour differs: ازرق/رمادي/فضي vs رمادي/فضي
 - FRESH (غسالة): `W7DD1255PC` [Raneen, Wazen] ~ `W7DD1255PCDS` [B.TECH] - colour differs: ازرق/رمادي/فضي vs رمادي
@@ -18,12 +17,15 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - FRESH (غسالة): `W9DD1455G1` [Carrefour] ~ `W9DD1455G1CG` [B.TECH] - same colour words - possibly the same product
 - FRESH (غسالة): `W9DD1455G1` [Carrefour] ~ `W9DD1455G1OB` [B.TECH] - colour differs: رمادي vs ازرق
 - FRESH (غسالة): `W9DD1455G1` [Carrefour] ~ `W9DD1455G1S` [B.TECH] - colour differs: رمادي vs ابيض
+- BEKO (غسالة): `WTV7512XMCI` [Jumia] ~ `WTV7512XMCI2` [Wazen] - colour differs: رمادي vs فضي
 - BEKO (غسالة): `WTV8612XMCI` [B.TECH, Raneen] ~ `WTV8612XMCI2` [Wazen] - colour differs: رمادي vs فضي
-- MIDEA (غسالة): `MA102W90P` [Ehab Center, Raneen, Wazen] ~ `MA102W90PGK` [B.TECH, Jumia] - colour differs: رمادي/فضي vs تيتانيوم/رمادي/فضي
+- MIDEA (غسالة): `MA102W90P` [Ehab Center, Raneen, Wazen] ~ `MA102W90PGK` [B.TECH, Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة): `MF100W70B` [Wazen] ~ `MF100W70BTT` [B.TECH] - same colour words - possibly the same product
 - MIDEA (غسالة): `MF110W80B` [B.TECH, Wazen] ~ `MF110W80BTT` [Carrefour, Jumia] - colour differs: تيتانيوم/فضي vs تيتانيوم/رمادي
+- MIDEA (غسالة): `MF200W90B` [Wazen] ~ `MF200W90BTT` [Jumia] - colour differs: فضي vs تيتانيوم/فضي
 - MIDEA (غسالة): `MF205W105WB` [Ehab Center] ~ `MF205W105WBTK` [B.TECH, Cairo Sales] - colour differs: تيتانيوم/فضي vs رمادي
-- MIDEA (غسالة): `MFN09W70B` [Ehab Center, Wazen] ~ `MFN09W70BS` [B.TECH, Jumia] - colour differs: فضي vs رمادي
+- MIDEA (غسالة): `MFN09W70B` [Ehab Center, Wazen] ~ `MFN09W70BS` [B.TECH, Jumia] - colour differs: فضي vs رمادي/فضي
+- MIDEA (غسالة): `MFN09W80B` [Ehab Center, Raneen, Wazen] ~ `MFN09W80BS` [Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة): `MTE02W100` [Raneen, Wazen] ~ `MTE02W100W` [Jumia] - no colour words in titles
 - MIDEA (غسالة): `MTE02W120` [Raneen, Wazen] ~ `MTE02W120W` [B.TECH, Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة): `MTE02W140` [Raneen] ~ `MTE02W140W` [B.TECH, Jumia] - same colour words - possibly the same product
@@ -31,24 +33,25 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - HAIER (غسالة): `HW100B14979S8` [B.TECH, Wazen] ~ `HW100B14979S8U1` [Carrefour] - same colour words - possibly the same product
 - ZANUSSI (ثلاجة): `ZRM3201A` [Ehab Center] ~ `ZRM3201AA` [2B, Jumia, Zanussi Official] - same colour words - possibly the same product
 - ZANUSSI (ثلاجة): `ZRM3201A` [Ehab Center] ~ `ZRM3201AB` [Zanussi Official] - colour differs: فضي vs اسود
-- BOSCH (غسالة): `WLZ2421S` [B.TECH] ~ `WLZ2421SE` [Jumia] - colour differs: انوكس/فضي vs فضي
+- ARMADILLO (غسالة): `ARMFL8K1200DG003` [Jumia] ~ `ARMFL8K1200DG003D` [B.TECH] - colour differs: رمادي vs فضي
 - CANDY (غسالة): `GVS107DC3` [Raneen] ~ `GVS107DC3R` [B.TECH] - colour differs: ابيض vs فضي
-- SHARP (غسالة أطباق): `QWV815A` [B.TECH] ~ `QWV815ABK` [Jumia] - same colour words - possibly the same product
-- SHARP (غسالة أطباق): `QWV815A` [B.TECH] ~ `QWV815ASS` [Jumia] - no colour words in titles
 - CASTLE (غسالة): `CWM1450` [B.TECH, Jumia] ~ `CWM1450G` [Carrefour] - same colour words - possibly the same product
+- CASTLE (غسالة): `CWM1450G` [Carrefour] ~ `CWM1450GP` [B.TECH] - no colour words in titles
+- ARISTON (ثلاجة): `ART70F1452D` [B.TECH] ~ `ART70F1452DXW` [Tabseeta] - no colour words in titles
 - ARISTON (ثلاجة): `ENTM18020` [Gaballah, Tabseeta] ~ `ENTM18020F` [Raneen] - no colour words in titles
 - ARISTON (ثلاجة): `ENXTY19222XFW` [Wazen] ~ `ENXTY19222XFWMA` [Gaballah] - no colour words in titles
+- TOSHIBA (ثلاجة): `GREF33TS` [B.TECH] ~ `GREF33TSL` [Jumia] - same colour words - possibly the same product
 - TOSHIBA (ثلاجة): `GRRT558WEPMN` [Jumia] ~ `GRRT558WEPMN5` [B.TECH] - same colour words - possibly the same product
 - TOSHIBA (ثلاجة): `GRRT559WEDMN` [Jumia] ~ `GRRT559WEDMN49` [B.TECH] - no colour words in titles
-- TOSHIBA (ثلاجة): `GRRT624WEPGN` [Jumia] ~ `GRRT624WEPGN22` [B.TECH] - colour differs: فضي vs اسود
-- TOSHIBA (ثلاجة): `GRRT624WEPGN` [Jumia] ~ `GRRT624WEPGN7` [B.TECH] - same colour words - possibly the same product
+- TOSHIBA (ثلاجة): `GRRT624WEPGN` [Jumia, Tabseeta] ~ `GRRT624WEPGN22` [B.TECH] - colour differs: فضي vs اسود
+- TOSHIBA (ثلاجة): `GRRT624WEPGN` [Jumia, Tabseeta] ~ `GRRT624WEPGN7` [B.TECH] - same colour words - possibly the same product
 - TOSHIBA (ثلاجة): `GRRT702WEPMN` [B.TECH, Jumia] ~ `GRRT702WEPMN02` [Wazen] - no colour words in titles
-- TOSHIBA (ثلاجة): `GRRT702WEPMN` [B.TECH, Jumia] ~ `GRRT702WEPMN06` [Wazen] - same colour words - possibly the same product
+- TOSHIBA (ثلاجة): `GRRT702WEPMN` [B.TECH, Jumia] ~ `GRRT702WEPMN06` [Wazen] - colour differs: رمادي/فضي vs رمادي
 - BEKO (ثلاجة): `GNE134626` [B.TECH] ~ `GNE134626ZX` [Jumia] - no colour words in titles
 - BEKO (ثلاجة): `RCNE590E35ZXP` [Azmy] ~ `RCNE590E35ZXP1` [Wazen] - no colour words in titles
 - BEKO (ثلاجة): `RCNE590E35ZXP` [Azmy] ~ `RCNE590E35ZXP2` [Ehab Center, Jumia, Wazen] - no colour words in titles
-- BEKO (ثلاجة): `RCNE590E35ZXP` [Azmy] ~ `RCNE590E35ZXP3` [Ehab Center, Wazen] - no colour words in titles
-- BEKO (ثلاجة): `RDNE420KD` [2B, B.TECH, Ehab Center, Gaballah, Jumia, Wazen] ~ `RDNE420KDB` [B.TECH, Ehab Center, Raneen, Wazen] - colour differs: فضي vs اسود/فضي
+- BEKO (ثلاجة): `RCNE590E35ZXP` [Azmy] ~ `RCNE590E35ZXP3` [Ehab Center, Jumia, Wazen] - no colour words in titles
+- BEKO (ثلاجة): `RDNE420KD` [2B, B.TECH, Ehab Center, Gaballah, Jumia, Tabseeta, Wazen] ~ `RDNE420KDB` [B.TECH, Ehab Center, Jumia, Raneen, Wazen] - colour differs: فضي vs اسود/فضي
 - BEKO (ثلاجة): `RDNE455M20X` [B.TECH] ~ `RDNE455M20XBI` [Raneen, Wazen] - same colour words - possibly the same product
 - BEKO (ثلاجة): `RDNE455M20XBI` [Raneen, Wazen] ~ `RDNE455M20XBID` [2B, B.TECH, Ehab Center, Gaballah, Jumia, Wazen] - colour differs: فضي vs اسود/ستانلس/فضي
 - BEKO (ثلاجة): `RDNE455M20XBI` [Raneen, Wazen] ~ `RDNE455M20XBIDB` [2B, B.TECH, Ehab Center, Gaballah, Wazen] - colour differs: فضي vs اسود
@@ -66,15 +69,17 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - FRESH (ثلاجة): `FNTMS470` [Jumia] ~ `FNTMS470Y` [B.TECH] - no colour words in titles
 - FRESH (ثلاجة): `FNTMS470Y` [B.TECH] ~ `FNTMS470YIT` [Jumia, Shaheen EG] - colour differs: ستانلس vs فضي
 - FRESH (ثلاجة): `FNTMS470Y` [B.TECH] ~ `FNTMS470YT` [Jumia] - no colour words in titles
+- FRESH (ثلاجة): `FNTMS580` [Jumia] ~ `FNTMS580YT` [B.TECH] - same colour words - possibly the same product
 - FRESH (ثلاجة): `MR470YGQ` [Raneen] ~ `MR470YGQB` [Wazen] - colour differs: احمر/اسود vs اسود
 - UNIONAIRE (ثلاجة): `URN500CLBLG` [B.TECH] ~ `URN500CLBLG1A` [Jumia] - no colour words in titles
 - UNIONAIRE (ثلاجة): `URN500CLBLG1ADTXH` [Jumia] ~ `URN500CLBLG1ADTXHS` [B.TECH] - same colour words - possibly the same product
 - UNIONAIRE (ثلاجة): `URN500LBLBADTS` [B.TECH] ~ `URN500LBLBADTSR` [Raneen] - same colour words - possibly the same product
-- UNIONAIRE (ثلاجة): `URN600LBG1ADTHR` [Jumia] ~ `URN600LBG1ADTHRI` [Wazen] - same colour words - possibly the same product
 - MIDEA (ثلاجة): `MDRT489MTN45` [B.TECH, Raneen, Wazen] ~ `MDRT489MTN45D` [Ehab Center, Jumia, Wazen] - same colour words - possibly the same product
 - MIDEA (ثلاجة): `MDRT580MTN46` [Jumia, Raneen, Wazen] ~ `MDRT580MTN46D` [B.TECH, Ehab Center, Jumia, Wazen] - same colour words - possibly the same product
 - WHITEWHALE (ثلاجة): `WR4385HB` [Jumia] ~ `WR4385HBX` [B.TECH] - same colour words - possibly the same product
 - WHITEWHALE (ثلاجة): `WRH4KBLAC` [B.TECH] ~ `WRH4KBLACK` [Wazen] - same colour words - possibly the same product
+- TORNADO (ثلاجة): `RF580TV` [Jumia] ~ `RF580TVBK` [2B] - colour differs: بيج vs اسود
+- TORNADO (ثلاجة): `RF580TV` [Jumia] ~ `RF580TVW` [B.TECH] - colour differs: بيج vs ابيض
 - SILTAL (ثلاجة): `SFB15S` [Jumia] ~ `SFB15SG` [B.TECH] - same colour words - possibly the same product
 - WHITEPOINT (ثلاجة): `WPR463VB` [Wazen] ~ `WPR463VBD` [B.TECH] - colour differs: ابيض/اسود vs ابيض/رمادي
 - KIRIAZI (ثلاجة): `E470NV` [2B, Raneen] ~ `E470NV2` [B.TECH] - same colour words - possibly the same product
@@ -85,11 +90,12 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - KIRIAZI (ثلاجة): `KH371NV` [Raneen] ~ `KH371NV2` [B.TECH] - same colour words - possibly the same product
 - BOSCH (فرن): `HBF011BA1` [2B, Al Reyada, Wazen] ~ `HBF011BA1T` [Al Reyada, Azmy, Ehab Center] - same colour words - possibly the same product
 - ECOMATIC (شفاط): `H6310TT` [Al Reyada, B.TECH, Jumia] ~ `H6310TTBK` [Al Reyada, Jumia, Raneen] - colour differs: اسود/ستانلس vs اسود
+- ECOMATIC (مسطح غاز): `G6404T` [Al Reyada, B.TECH, Jumia] ~ `G6404TTD` [Al Reyada, Jumia, Raneen] - colour differs: اسود/ستانلس vs ستانلس/فضي
+- PURITY (مسطح غاز): `OPT601GG` [Al Reyada, Raneen, Shaheen EG] ~ `OPT601GGD` [2B, Al Reyada, Gaballah, Shaheen EG] - colour differs: ستانلس/فضي vs انوكس/ستانلس
+- ARISTON (مسطح غاز): `PHN961TS` [Wazen] ~ `PHN961TSIX` [B.TECH] - same colour words - possibly the same product
 - PURITY (بوتاجاز): `FRGG9050` [Al Reyada, B.TECH, Gaballah, Jumia, Shaheen EG] ~ `FRGG9050BL` [Raneen] - colour differs: اسود/فضي vs اسود
 - PURITY (بوتاجاز): `FRGG9060` [Raneen] ~ `FRGG9060B` [B.TECH, Jumia] - colour differs: فضي vs اسود
 - PURITY (بوتاجاز): `FRGG9060` [Raneen] ~ `FRGG9060X` [B.TECH, Jumia] - colour differs: فضي vs اسود/فضي
-- PURITY (مسطح غاز): `OPT601GG` [Al Reyada, Raneen, Shaheen EG] ~ `OPT601GGD` [2B, Al Reyada, Gaballah, Shaheen EG] - colour differs: ستانلس/فضي vs انوكس/ستانلس
-- ARISTON (مسطح غاز): `PHN961TS` [Wazen] ~ `PHN961TSIX` [B.TECH] - same colour words - possibly the same product
 - PURITY (باكدج): `KPT908GGD` [Al Reyada, Raneen, Shaheen EG] ~ `KPT908GGDX` [Gaballah] - no colour words in titles
 - PURITY (فرن): `OPREE10` [Raneen] ~ `OPREE10BL` [Al Reyada] - no colour words in titles
 - KITCHENLINE (مسطح غاز): `ZPVTN05` [B.TECH] ~ `ZPVTN05N` [Al Reyada] - no colour words in titles
@@ -101,50 +107,57 @@ Add a rule to REGION_TAILS in tools/pricebook.py only when the suffix is a marke
 - TOSHIBA (ديب فريزر): `GF22HS` [B.TECH] ~ `GF22HSL` [Raneen] - same colour words - possibly the same product
 - TOSHIBA (بوتاجاز): `90MG5GE` [Azmy, Raneen] ~ `90MG5GEGR` [Wazen] - colour differs: اسود vs رمادي
 - TOSHIBA (بوتاجاز): `90MG5GE` [Azmy, Raneen] ~ `90MG5GEMG` [Wazen] - colour differs: اسود vs رمادي
+- TOSHIBA (بوتاجاز): `RLA290MG5GEMG` [Jumia] ~ `RLA290MG5GEMGEM` [B.TECH] - no colour words in titles
 - TOSHIBA (مايكروويف): `EG25PEI` [Raneen] ~ `EG25PEIBK` [Ehab Center, Wazen] - same colour words - possibly the same product
 - TOSHIBA (مايكروويف): `EM25PEI` [Raneen] ~ `EM25PEIBK` [Ehab Center, Wazen] - same colour words - possibly the same product
 - TOSHIBA (مايكروويف): `EM36PFI` [Raneen] ~ `EM36PFIMB` [Wazen] - colour differs: اسود/فضي vs فضي
 - TOSHIBA (مايكروويف): `EM45PFI` [Azmy, Raneen] ~ `EM45PFIMB` [Ehab Center, Wazen] - colour differs: اسود vs فضي
-- MIDEA (غسالة أطباق): `MDWEF1433D` [Jumia] ~ `MDWEF1433DB` [Ehab Center, Wazen] - colour differs: فضي vs اسود
-- MIDEA (غسالة أطباق): `MDWEF1433D` [Jumia] ~ `MDWEF1433DSS` [Ehab Center, Raneen, Wazen] - colour differs: فضي vs ستانلس/فضي
+- MIDEA (غسالة أطباق): `MDWEF1433D` [Jumia] ~ `MDWEF1433DB` [Ehab Center, Wazen] - no colour words in titles
+- MIDEA (غسالة أطباق): `MDWEF1433D` [Jumia] ~ `MDWEF1433DSS` [Ehab Center, Raneen, Wazen] - no colour words in titles
 - MIDEA (غسالة أطباق): `MDWEF1433DB` [Ehab Center, Wazen] ~ `MDWEF1433DBWI` [Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة أطباق): `MDWEF1433DSS` [Ehab Center, Raneen, Wazen] ~ `MDWEF1433DSSWI` [B.TECH, Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة أطباق): `MDWEF1533GURBS` [Ehab Center, Wazen] ~ `MDWEF1533GURBSWU` [B.TECH, Jumia] - same colour words - possibly the same product
-- MIDEA (غسالة أطباق): `MDWPF1333C` [Jumia] ~ `MDWPF1333CS` [Ehab Center, Wazen] - same colour words - possibly the same product
-- MIDEA (غسالة أطباق): `MDWPF1333CS` [Ehab Center, Wazen] ~ `MDWPF1333CSW` [B.TECH, Jumia] - same colour words - possibly the same product
+- MIDEA (غسالة أطباق): `MDWPF1333CS` [Ehab Center, Jumia, Wazen] ~ `MDWPF1333CSW` [B.TECH, Jumia] - same colour words - possibly the same product
 - MIDEA (غسالة أطباق): `MDWPF1433CS` [Ehab Center, Wazen] ~ `MDWPF1433CSW` [B.TECH, Jumia] - same colour words - possibly the same product
 - ALASKA (ديب فريزر): `CH140ST` [Jumia] ~ `CH140STS` [B.TECH] - colour differs: ابيض vs فضي
+- NOUR (بوتاجاز): `GCSC544` [B.TECH] ~ `GCSC544CU` [Jumia] - colour differs: فضي vs اسود/فضي
 - FRESH (ديب فريزر): `FDF190` [Jumia, Wazen] ~ `FDF190F` [B.TECH] - same colour words - possibly the same product
 - FRESH (ديب فريزر): `FDF190` [Jumia, Wazen] ~ `FDF190S` [Ehab Center] - same colour words - possibly the same product
 - FRESH (ديب فريزر): `FNUMT270B` [B.TECH] ~ `FNUMT270BND` [Shaheen EG] - same colour words - possibly the same product
 - FRESH (ديب فريزر): `FNUMT301` [B.TECH] ~ `FNUMT301SB` [Jumia] - colour differs: ستانلس vs اسود
+- FRESH (ديب فريزر): `FNUMT301` [B.TECH] ~ `FNUMT301SG` [Jumia] - colour differs: ستانلس vs رمادي
 - FRESH (ديب فريزر): `FNUMT301` [B.TECH] ~ `FNUMT301T` [Jumia, Shaheen EG] - no colour words in titles
 - WHITEPOINT (غسالة أطباق): `WPD105` [B.TECH, Jumia, Wazen] ~ `WPD105DS` [Raneen] - colour differs: ابيض/فضي vs فضي
 - HAMBURG (ديب فريزر): `VF2025` [Wazen] ~ `VF2025S` [Jumia] - same colour words - possibly the same product
 - FRESH (شفاط): `HB0103` [Jumia] ~ `HB0103RT` [Raneen] - no colour words in titles
-- FRANKE (شفاط): `FJO624` [Jumia, Shaheen EG] ~ `FJO624XS` [B.TECH] - colour differs: ستانلس vs فضي
+- FRANKE (شفاط): `FJO624` [Jumia, Shaheen EG] ~ `FJO624XS` [B.TECH, Jumia] - colour differs: ستانلس vs فضي
 - KIRIAZI (ديب فريزر): `E230N5` [Raneen, Shaheen EG] ~ `E230N53` [Jumia] - no colour words in titles
-- KIRIAZI (ديب فريزر): `KH256VF` [Jumia] ~ `KH256VFB` [2B] - no colour words in titles
-- KIRIAZI (ديب فريزر): `KH256VF` [Jumia] ~ `KH256VFS` [2B] - no colour words in titles
+- KIRIAZI (ديب فريزر): `KH256VF` [B.TECH, Jumia] ~ `KH256VFB` [2B] - colour differs: فضي vs اسود
+- KIRIAZI (ديب فريزر): `KH256VF` [B.TECH, Jumia] ~ `KH256VFS` [2B] - same colour words - possibly the same product
+- SHARP (غسالة أطباق): `QWV815A` [B.TECH] ~ `QWV815ABK` [Jumia] - same colour words - possibly the same product
+- SHARP (غسالة أطباق): `QWV815A` [B.TECH] ~ `QWV815ASS` [Jumia] - no colour words in titles
 - SHARP (ديب فريزر): `FJEC23` [2B, Jumia, Raneen, Wazen] ~ `FJEC23BK` [Gaballah] - no colour words in titles
 - TOSHIBA (غسالة أطباق): `13F8AF` [Raneen] ~ `13F8AFSS` [Wazen] - same colour words - possibly the same product
 - TOSHIBA (غسالة أطباق): `15F6AF` [Raneen] ~ `15F6AFG` [Wazen] - colour differs: اسود vs رمادي
 - MIDEA (بوتاجاز): `MG24TE` [Raneen] ~ `MG24TESS` [Ehab Center, Wazen] - colour differs: اسود/فضي vs ستانلس/فضي
 - MIDEA (بوتاجاز): `MG36LE` [Raneen] ~ `MG36LEBK` [Wazen] - same colour words - possibly the same product
 - NARDI (فرن): `FMX064XN` [B.TECH] ~ `FMX064XN2` [Ehab Center, Gaballah] - no colour words in titles
-- MIDEA (مايكروويف): `EG0P042MX` [Ehab Center, Wazen] ~ `EG0P042MXS` [Jumia] - same colour words - possibly the same product
-- MIDEA (مايكروويف): `EG9P022MX` [Ehab Center, Wazen] ~ `EG9P022MXB` [Jumia] - same colour words - possibly the same product
-- MIDEA (مايكروويف): `EM0P042MX` [Ehab Center, Wazen] ~ `EM0P042MXS` [Jumia] - same colour words - possibly the same product
+- MIDEA (مايكروويف): `EG0P042MX` [Ehab Center, Wazen] ~ `EG0P042MXS` [Jumia, Tabseeta] - same colour words - possibly the same product
+- MIDEA (مايكروويف): `EG9P022MX` [Ehab Center, Wazen] ~ `EG9P022MXB` [Jumia, Tabseeta] - same colour words - possibly the same product
+- MIDEA (مايكروويف): `EM0P042MX` [Ehab Center, Wazen] ~ `EM0P042MXS` [Jumia, Tabseeta] - same colour words - possibly the same product
+- MIDEA (مايكروويف): `EM9P022MX` [Ehab Center, Wazen] ~ `EM9P022MXB` [Jumia, Tabseeta] - same colour words - possibly the same product
 - MIDEA (مايكروويف): `MM7P012LV` [Raneen] ~ `MM7P012LVB` [Jumia] - same colour words - possibly the same product
-- FRESH (مايكروويف): `FMW20MC` [Wazen] ~ `FMW20MCBM` [Jumia] - same colour words - possibly the same product
+- FRESH (مايكروويف): `FMW20MC` [Wazen] ~ `FMW20MCBM` [Ehab Center, Jumia] - same colour words - possibly the same product
 - FRESH (مايكروويف): `FMW20MCS` [Jumia, Wazen] ~ `FMW20MCSM` [Ehab Center, Wazen] - same colour words - possibly the same product
 - FRESH (مايكروويف): `FMW25MCB` [Jumia, Wazen] ~ `FMW25MCBW` [Jumia, Raneen] - colour differs: اسود vs اسود/فضي
 - FRESH (مايكروويف): `FMW36KC` [Jumia] ~ `FMW36KCS` [Wazen] - colour differs: اسود vs فضي
-- HELLER (مايكروويف): `HMBN34GCSL` [Ehab Center] ~ `HMBN34GCSL0` [Gaballah] - no colour words in titles
+- HELLER (مايكروويف): `HMBN34GCSL` [Ehab Center, Jumia] ~ `HMBN34GCSL0` [Gaballah] - no colour words in titles
 - MIDEA (سخان): `12MZNEG` [Raneen, Wazen] ~ `12MZNEGS` [Ehab Center] - colour differs: رمادي vs فضي
 - MIDEA (سخان): `20MDNEG` [Raneen] ~ `20MDNEGS` [Ehab Center] - colour differs: رمادي vs فضي
 - ZANUSSI (سخان): `ZYG06313` [Jumia] ~ `ZYG06313SL` [Raneen] - no colour words in titles
 - ZANUSSI (سخان): `ZYG06313` [Jumia] ~ `ZYG06313WL` [Wazen] - no colour words in titles
 - ZANUSSI (سخان): `ZYG06313WL` [Wazen] ~ `ZYG06313WL2` [Zanussi Official] - same colour words - possibly the same product
 - JAC (مايكروويف): `NGM2002` [2B, Jumia] ~ `NGM2002W` [Wazen] - colour differs: اسود vs ابيض
+- WHITEWHALE (ديب فريزر): `WCF345` [Jumia] ~ `WCF345XB` [Wazen] - same colour words - possibly the same product
+- WHITEWHALE (ديب فريزر): `WCF345` [Jumia] ~ `WCF345XC` [Wazen] - colour differs: ابيض/اسود vs ابيض
 - BLACK+DECKER (بوتاجاز): `RC2850` [2B] ~ `RC2850B5` [Jumia] - same colour words - possibly the same product

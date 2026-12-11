@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "total": 11768,
+ "date": "2026-12-11",
+ "total": 12452,
  "per_shop": {
   "2B": {
    "listings": 295,
@@ -9,24 +9,24 @@
    "price_outlier": 2
   },
   "Al Reyada": {
-   "listings": 1400,
-   "no_model": 411,
-   "no_specs": 589,
-   "stale_14d": 3
+   "listings": 1410,
+   "no_model": 412,
+   "no_specs": 581,
+   "stale_14d": 11
   },
   "Azmy": {
-   "listings": 397,
+   "listings": 399,
    "no_specs": 260,
-   "stale_14d": 11,
+   "stale_14d": 14,
    "no_model": 21
   },
   "B.TECH": {
-   "listings": 1352,
+   "listings": 1374,
    "no_image": 68,
    "no_image_anywhere": 61,
    "no_url": 56,
-   "no_specs": 436,
-   "no_model": 253,
+   "no_specs": 443,
+   "no_model": 257,
    "stale_14d": 65,
    "price_outlier": 3
   },
@@ -34,7 +34,7 @@
    "listings": 15,
    "no_image": 15,
    "stale_14d": 15,
-   "no_image_anywhere": 4,
+   "no_image_anywhere": 1,
    "no_specs": 14,
    "no_url": 1
   },
@@ -56,23 +56,23 @@
    "stale_14d": 1
   },
   "Ehab Center": {
-   "listings": 750,
-   "no_specs": 514,
-   "stale_14d": 100,
+   "listings": 756,
+   "no_specs": 519,
+   "stale_14d": 197,
    "no_model": 106,
    "no_image": 11,
    "no_image_anywhere": 2
   },
   "Gaballah": {
-   "listings": 581,
-   "no_specs": 325,
+   "listings": 589,
+   "no_specs": 329,
    "no_model": 145
   },
   "Jumia": {
-   "listings": 3175,
-   "no_specs": 2901,
-   "no_model": 1686,
-   "stale_14d": 126,
+   "listings": 3643,
+   "no_specs": 3313,
+   "no_model": 1908,
+   "stale_14d": 268,
    "no_image": 5,
    "no_image_anywhere": 4,
    "price_outlier": 3
@@ -88,9 +88,8 @@
    "no_image": 28,
    "no_image_anywhere": 24,
    "no_specs": 1545,
-   "stale_14d": 176,
-   "no_model": 250,
-   "price_outlier": 1
+   "stale_14d": 324,
+   "no_model": 250
   },
   "Shaheen": {
    "listings": 1,
@@ -98,26 +97,27 @@
   },
   "Shaheen EG": {
    "listings": 301,
-   "no_specs": 123,
-   "no_model": 58
-  },
-  "Tabseeta": {
-   "listings": 43,
-   "no_specs": 28,
-   "no_model": 3
-  },
-  "Wazen": {
-   "listings": 1456,
-   "no_specs": 472,
-   "no_model": 183,
+   "no_specs": 99,
+   "no_model": 58,
    "stale_14d": 4
   },
+  "Tabseeta": {
+   "listings": 208,
+   "no_specs": 156,
+   "no_model": 9
+  },
+  "Wazen": {
+   "listings": 1458,
+   "no_specs": 472,
+   "no_model": 183,
+   "stale_14d": 3
+  },
   "Zanussi Official": {
-   "listings": 85,
+   "listings": 86,
+   "stale_14d": 20,
    "no_image": 19,
-   "stale_14d": 19,
    "no_image_anywhere": 17,
-   "no_model": 26,
+   "no_model": 27,
    "no_specs": 42
   },
   "Zanussi Showroom": {
@@ -143,7 +143,7 @@
    "shop": "B.TECH",
    "name": "Toshiba Top Load washing Machine , 11 kg , Silver - AEW-E1150SUP(DS)",
    "price": 500000,
-   "median": 19107
+   "median": 20690
   },
   {
    "id": 11016,
@@ -164,7 +164,7 @@
    "shop": "2B",
    "name": "Beko Built-in Hood 60 CM - Black - BHCA66641BFBHSE",
    "price": 100000,
-   "median": 13899
+   "median": 14399
   },
   {
    "id": 11142,
@@ -185,14 +185,7 @@
    "shop": "Jumia",
    "name": "Bosch شفاط بوش DWP64CC60Z مزود بإضاءة LED، 60 سم - أسود",
    "price": 39999,
-   "median": 14444
-  },
-  {
-   "id": 3820,
-   "shop": "Raneen",
-   "name": "غسالة فول اوتوماتيك بيكو، 9 كيلو، 1200 لفة، شاشة ديجيتال، باب كبير، WTX 91232 XM",
-   "price": 39810,
-   "median": 15859
+   "median": 14399
   }
  ]
 }
