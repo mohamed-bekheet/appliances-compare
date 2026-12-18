@@ -1,34 +1,34 @@
 {
- "date": "2026-12-11",
- "total": 12452,
+ "date": "2026-12-18",
+ "total": 12801,
  "per_shop": {
   "2B": {
-   "listings": 295,
-   "no_specs": 270,
+   "listings": 296,
+   "no_specs": 271,
    "no_model": 59,
+   "stale_14d": 18,
    "price_outlier": 2
   },
   "Al Reyada": {
-   "listings": 1410,
-   "no_model": 412,
-   "no_specs": 581,
-   "stale_14d": 11
+   "listings": 1413,
+   "no_model": 409,
+   "no_specs": 582,
+   "stale_14d": 22
   },
   "Azmy": {
-   "listings": 399,
-   "no_specs": 260,
-   "stale_14d": 14,
-   "no_model": 21
+   "listings": 402,
+   "no_specs": 262,
+   "stale_14d": 21,
+   "no_model": 22
   },
   "B.TECH": {
-   "listings": 1374,
+   "listings": 1390,
    "no_image": 68,
    "no_image_anywhere": 61,
    "no_url": 56,
-   "no_specs": 443,
-   "no_model": 257,
-   "stale_14d": 65,
-   "price_outlier": 3
+   "no_specs": 449,
+   "no_model": 265,
+   "stale_14d": 71
   },
   "Cairo Sales": {
    "listings": 15,
@@ -56,23 +56,24 @@
    "stale_14d": 1
   },
   "Ehab Center": {
-   "listings": 756,
-   "no_specs": 519,
-   "stale_14d": 197,
-   "no_model": 106,
-   "no_image": 11,
+   "listings": 778,
+   "no_specs": 523,
+   "stale_14d": 163,
+   "no_model": 111,
+   "no_image": 10,
    "no_image_anywhere": 2
   },
   "Gaballah": {
-   "listings": 589,
+   "listings": 590,
    "no_specs": 329,
-   "no_model": 145
+   "no_model": 145,
+   "stale_14d": 3
   },
   "Jumia": {
-   "listings": 3643,
-   "no_specs": 3313,
-   "no_model": 1908,
-   "stale_14d": 268,
+   "listings": 3861,
+   "no_specs": 3498,
+   "no_model": 2055,
+   "stale_14d": 292,
    "no_image": 5,
    "no_image_anywhere": 4,
    "price_outlier": 3
@@ -84,41 +85,41 @@
    "stale_14d": 1
   },
   "Raneen": {
-   "listings": 1832,
-   "no_image": 28,
-   "no_image_anywhere": 24,
-   "no_specs": 1545,
-   "stale_14d": 324,
-   "no_model": 250
+   "listings": 1902,
+   "no_image": 25,
+   "no_image_anywhere": 22,
+   "no_specs": 1584,
+   "stale_14d": 362,
+   "no_model": 257
   },
   "Shaheen": {
    "listings": 1,
    "stale_14d": 1
   },
   "Shaheen EG": {
-   "listings": 301,
+   "listings": 303,
    "no_specs": 99,
    "no_model": 58,
-   "stale_14d": 4
+   "stale_14d": 7
   },
   "Tabseeta": {
-   "listings": 208,
-   "no_specs": 156,
+   "listings": 209,
+   "no_specs": 157,
    "no_model": 9
   },
   "Wazen": {
-   "listings": 1458,
+   "listings": 1466,
    "no_specs": 472,
-   "no_model": 183,
-   "stale_14d": 3
+   "no_model": 184,
+   "stale_14d": 2
   },
   "Zanussi Official": {
-   "listings": 86,
-   "stale_14d": 20,
+   "listings": 90,
+   "stale_14d": 24,
    "no_image": 19,
    "no_image_anywhere": 17,
-   "no_model": 27,
-   "no_specs": 42
+   "no_model": 28,
+   "no_specs": 44
   },
   "Zanussi Showroom": {
    "listings": 13,
@@ -131,27 +132,6 @@
   }
  },
  "outliers": [
-  {
-   "id": 11049,
-   "shop": "B.TECH",
-   "name": "Toshiba Top Load washing Machine , 8 kg , Silver - AW-J800AUPEG",
-   "price": 500000,
-   "median": 11999
-  },
-  {
-   "id": 11053,
-   "shop": "B.TECH",
-   "name": "Toshiba Top Load washing Machine , 11 kg , Silver - AEW-E1150SUP(DS)",
-   "price": 500000,
-   "median": 20690
-  },
-  {
-   "id": 11016,
-   "shop": "B.TECH",
-   "name": "Midea NoFrost Upright Deep Freezer , 174 Liter Inverter Motor , Silver - MDRU255",
-   "price": 500000,
-   "median": 21999
-  },
   {
    "id": 10898,
    "shop": "2B",
@@ -171,7 +151,7 @@
    "shop": "Jumia",
    "name": "Fresh ديب فريزر رأسي فريش 6 أدراج بدون مقبض- تحكم باللمس أستانلس ستيل /FNU-MRT 2",
    "price": 100000,
-   "median": 23096
+   "median": 23334
   },
   {
    "id": 11158,
